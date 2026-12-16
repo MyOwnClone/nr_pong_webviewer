@@ -15,11 +15,11 @@ resources:
     </head>
     <body>
         <h1>NrPong</h1>
-        <h3>Pong arcade game implemented as two neural networks</h3><br>
+        <i>Pong arcade game implemented as two neural networks:</i><br>
         Convnet + PixelShuffler for rendering and LSTM for ball "physics" and collision detection.<br>
-        Use paddle mode dropdown menus to control how paddles operate.
-        After each loss, the game state is randomly reset.
-        To play the game, set left paddle to "follow" and right paddle to "player" and then you can control right paddle by "Right paddle Y" slider with your mouse.
+        Use paddle mode dropdown menus to control how paddles operate.<br>
+        After each loss, the game state is randomly reset.<br>
+        To play the game, set left paddle to "follow" and right paddle to "player" and then you can control right paddle by "Right paddle Y" slider with your mouse.<br>
         Training repository coming soon!<br>
         <b>Research and development by Tomas Vymazal</b>
         <br>
@@ -44,8 +44,8 @@ resources:
             ball x:<label id="ball_x_label"></label><input type="range" min="10" max="390" value="0" class="slider" id="ball_x_slider">
             ball y:<label id="ball_y_label"></label><input type="range" min="10" max="390" value="0" class="slider" id="ball_y_slider" style="writing-mode: vertical-lr;"><br>
             paused: <input id="paused_checkbox" type="checkbox"/>
-            left paddle mode: <select id="left_paddle_mode" value="follow"><option value="static">static</option><option value="follow">follow</option></select><br>
-            right paddle mode: <select id="right_paddle_mode" value="follow"><option value="static">static</option><option value="follow">follow</option><option value="player">player</option></select><br>
+            left paddle mode: <select id="left_paddle_mode"><option value="static">static</option><option value="follow" selected="1">follow</option></select><br>
+            right paddle mode: <select id="right_paddle_mode"><option value="static">static</option><option value="follow" selected="1">follow</option><option value="player">player</option></select><br>
         </div>        
         <script src="3rdparty/ort.min.js"></script> <!-- Onnx Runtime for neural network inference -->
         <script>
